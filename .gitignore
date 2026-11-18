@@ -1,0 +1,19 @@
+# Entornos virtuales
+venv/
+.venv/
+env/
+
+# Caché de Python
+__pycache__/
+*.py[cod]
+
+# Base de datos SQLite local (se regenera sola al correr main.py)
+*.db
+*.sqlite3
+
+# Archivos de configuración de IDEs
+.vscode/
+.idea/
+
+#Pruebas de bloques de desarrollo
+Pruebas/
