@@ -1,0 +1,21 @@
+platillo_id,nombre,categoria,costo_produccion,precio_venta
+101,Hamburguesa Clasica,Hamburguesas,32.00,79.00
+102,Hamburguesa 4 Quesos,Hamburguesas,36.00,79.00
+103,Hamburguesa Pollo,Hamburguesas,31.00,79.00
+104,Hamburguesa Boneless,Hamburguesas,35.00,79.00
+105,Hamburguesa Cebolla Crujiente,Hamburguesas,34.00,79.00
+106,Hamburguesa BBQ,Hamburguesas,35.00,79.00
+107,Hamburguesa Hawaiana,Hamburguesas,34.00,79.00
+108,Hamburguesa LC,Hamburguesas,26.00,69.00
+109,Combo Hamburguesa + Papas + Refresco,Combos,48.00,119.00
+201,Orden Boneless,Snacks,46.00,109.00
+202,Dedos de Queso (6 pz),Snacks,32.00,79.00
+203,Papas Chicas,Snacks,10.00,30.00
+204,Papas Medianas,Snacks,16.00,49.00
+205,Jalapenos Chicos (6 pz),Snacks,18.00,49.00
+206,Jalapenos Medianos (15 pz),Snacks,25.00,61.00
+207,Nuggets 5 pz,Snacks,17.00,49.00
+208,Nuggets 7 pz,Snacks,23.00,65.00
+209,Nuggets 11 pz,Snacks,35.00,99.00
+301,Frappe o Cafe,Bebidas,22.00,65.00
+302,Refresco 355ml,Bebidas,11.00,24.00
