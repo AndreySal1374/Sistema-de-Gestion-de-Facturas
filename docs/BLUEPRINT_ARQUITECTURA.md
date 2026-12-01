@@ -1,5 +1,9 @@
 # Blueprint de Arquitectura y Gobernanza de Datos — "Matambre" (v1.0.0)
 
+## 0. Nombres integrantes
+Andrey Salcedo Hernandez
+Diego Emiliano Olivares Silva
+
 ## 1. Contexto y Modalidad "Proyecto Puente"
 Este proyecto acopla el **Sistema de Gestión de Facturas (OLTP en Python + SQLite)** desarrollado previamente como aplicación de escritorio, con una **Arquitectura Analítica Híbrida (OLAP)** diseñada para el negocio real de comida rápida **"Matambre"** (hamburguesas, snacks y bebidas vendidas en mostrador y plataformas de delivery).
 Mencion no pagada (100% recomendado)
